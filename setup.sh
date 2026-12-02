@@ -31,7 +31,7 @@ export BASH_SOURCE="openembedded-core/oe-init-build-env"
 
 # add the missing layers
 echo "Adding layers"
-bitbake-layers add-layer ../meta-odroid
+bitbake-layers add-layer ../meta-odroid/meta-odroid
 
 # fix the configuration
 echo "Creating auto.conf"
