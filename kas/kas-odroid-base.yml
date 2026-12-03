@@ -6,7 +6,7 @@ distro: poky
 repos:
   meta-odroid:
     layers:
-      ../meta-odroid:
+      meta-odroid:
       meta-odroid-extras:
 
   poky:

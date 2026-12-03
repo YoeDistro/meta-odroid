@@ -8,7 +8,13 @@ to have effect. To enable them, add in configuration file the following line.
   DISTRO_FEATURES:append = " x11"
 
 If meta-odroid-extras is included, but x11 is not enabled as a
-distro feature a warning is printed at parse time:
+distro feature, the sanity-meta-odroid-extras class prints a warning
+at parse time. The layer can no longer inherit it globally, so add it
+to your configuration to get the check:
+
+  INHERIT += "sanity-meta-odroid-extras"
+
+The warning reads:
 
     You have included the meta-odroid-extras layer, but
     'x11' has not been enabled in your DISTRO_FEATURES.

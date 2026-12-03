@@ -85,6 +85,10 @@ please send patches
 emmc support is not working.
 
 
+The repository holds two layers, meta-odroid and meta-odroid-extras;
+add meta-odroid/meta-odroid (and optionally
+meta-odroid/meta-odroid-extras) to BBLAYERS.
+
 This layer depends on:
 
 Core and Bitbake combo:
