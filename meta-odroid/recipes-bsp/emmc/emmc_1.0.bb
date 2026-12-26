@@ -7,8 +7,8 @@ SECTION = "bootloaders"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/GPL-2.0-only;md5=801f80980d171dd6425610833a22dbe6"
 
-do_patch[noexec] = "1"
-do_compile[noexec] = "1"
+do_patch[noexec] = True
+do_compile[noexec] = True
 
 SRC_URI = "file://emmc.tmp"
 EMMC_DEVICE = "/dev/mmcblk0boot0"
@@ -16,7 +16,7 @@ EMMC_ROOTFS = "/dev/mmcblk0"
 EMMC_MNT = "/mnt"
 FSTYPE = "ext4"
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 do_configure () {
     cat ${UNPACKDIR}/emmc.tmp > ${B}/emmc.sh

@@ -10,16 +10,16 @@ SRC_URI = "git://github.com/ARM-software/arm-trusted-firmware.git;branch=master;
 
 export CROSS_COMPILE = "${TARGET_PREFIX}"
 
-CFLAGS[unexport] = "1"
-LDFLAGS[unexport] = "1"
-AS[unexport] = "1"
-LD[unexport] = "1"
+CFLAGS[unexport] = True
+LDFLAGS[unexport] = True
+AS[unexport] = True
+LD[unexport] = True
 
 inherit native
 
 PV = "1.2+git${SRCPV}"
 
-do_configure[noexec] = "1"
+do_configure[noexec] = True
 
 do_compile () {
 	oe_runmake -C ${S}/tools/fip_create/

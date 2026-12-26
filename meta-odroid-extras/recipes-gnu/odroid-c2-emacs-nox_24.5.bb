@@ -6,7 +6,7 @@ SRC_URI = "file://odroid-c2-emacs.tar.gz"
 
 FILES:${PN}="${prefix}"
 
-INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
+INHIBIT_PACKAGE_DEBUG_SPLIT = True
 INHIBIT_PACKAGE_STRIP = "1"
 PACKAGES= "${PN}"
 
