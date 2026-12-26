@@ -11,9 +11,9 @@ SRC_URI = "\
     file://tzsw.bin.hardkernel \
     "
 
-do_patch[noexec] = "1"
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_patch[noexec] = True
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install:odroid-c2 () {
 	install -d ${D}/boot
